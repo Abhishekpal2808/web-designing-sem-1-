@@ -1,0 +1,37 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 10px;
+}
+
+.header {
+    background-color: #cccccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    color: red;
+}
+
+.nav-row {
+    margin-bottom: 10px;
+}
+
+.nav-row a {
+    display: inline-block;
+    padding: 8px 12px;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #551a8b;
+    font-size: 16px;
+}
+
+.blue-row a {
+    background-color: #add8e6;
+}
+
+.green-row a {
+    background-color: #90ee90;
+}
